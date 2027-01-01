@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01 00:20 JST",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 00:52 JST",
   "universe_size": 300,
   "top50": [
     {
@@ -644,7 +644,7 @@
       "total_score": 55,
       "rsi": 50.8,
       "range_pos": 36.5,
-      "per": 34.533085,
+      "per": 34.533962,
       "pbr": 17.154606,
       "roe": 65.4,
       "div_yield": 36.0
